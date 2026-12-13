@@ -1,12 +1,5 @@
 {
-  "errors": {
-    "panchgani_asian_tour": {
-      "first_at": "2026-12-13T06:10:41Z",
-      "kind": "http_525",
-      "last_notified_at": "2026-12-13T06:10:41Z",
-      "message": "HTTP 525"
-    }
-  },
+  "errors": {},
   "last_heartbeat_at": "2026-12-13T00:00:58Z",
   "notified": {
     "panchgani_asian_tour": [
