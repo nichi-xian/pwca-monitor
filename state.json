@@ -40,6 +40,9 @@
       "sha256:5db77906f5b3f9281f03606cb00c2914a1db5db20bb0907a8a515bce70d8b60a",
       "sha256:388d057e8b2e2a811e188f29920bf2c211b7a1c2883c9727f1b40ac92aeb19f8",
       "sha256:b4bc4f3627849946d3de942039c93a3dbf7321d7abfe16062b0d34289bb56e60"
+    ],
+    "pwca_news~ac1f50c5cc": [
+      "sha256:3f32522ba7d90d34d55992353c61ed4b899b15f6fcce11cdcd5efdc83e60d0ab"
     ]
   },
   "pages": {
@@ -147,9 +150,10 @@
     },
     "pwca_news": {
       "attachments": [],
-      "content_hash": "sha256:3091b1d9f38f022e2f23187cc4385206f6d645b3556182a899d47c130ecebc25",
+      "content_hash": "sha256:7e93066967c77b94127bbcfcc16b3eb0c747e02084138b9fdc992e4793dd0f27",
       "final_url": "https://pwca.org/news",
       "headings": [
+        "Open Call: Social Media Manager for the Paragliding World Cup",
         "Update on the 2027 PWCA calendar",
         "Congratulations to the winners, PWCA Brazil Baixo Guandu 2026",
         "A Tactical Final Day in Baixo Guandu",
@@ -157,11 +161,14 @@
         "A Dramatic Finish in Unusual Baixo Guandu Conditions",
         "Task 3 - A Scenic 101 km Race Through Baixo Guandu",
         "A Strong Start to the PWC in Brazil",
-        "PWC Baixo Guandu: Back to Brazil",
-        "Congratulations to the winners, PWC Bulgaria, Sopot, 2026"
+        "PWC Baixo Guandu: Back to Brazil"
       ],
-      "last_success_at": "2026-12-02T18:50:38Z",
+      "last_success_at": "2026-12-28T09:20:41Z",
       "links": [
+        {
+          "text": "Continue reading...",
+          "url": "https://pwca.org/news/168"
+        },
         {
           "text": "Continue reading...",
           "url": "https://pwca.org/news/165"
@@ -193,33 +200,11 @@
         {
           "text": "Continue reading...",
           "url": "https://pwca.org/news/156"
-        },
-        {
-          "text": "Continue reading...",
-          "url": "https://pwca.org/news/155"
         }
       ],
-      "normalized_text": "Update on the 2027 PWCA calendar\n02/12/2026\nDear Pilots,Yesterday, 01 dec 2026, the organiser of the planned 2027 PWC in Targasonne has informed us that they withdrawn, citing uncertainty surrounding the ongoing budget vote. Organisers need fin...\nContinue reading...\nCongratulations to the winners, PWCA Brazil Baixo Guandu 2026\n11/10/2026\nOverall, Andy Aebi claimed victory in the Competition, followed by Claudio Matos and Erico Oliveira in 2nd and 3rd place, respectively.In the Women's ranking, Violeta Jimenez dominated the field in fi...\nContinue reading...\nA Tactical Final Day in Baixo Guandu\n10/10/2026\nThe final task of the PWC Brazil was flown in weaker conditions, making it a noticeably slower and more tactical race under another mostly blue sky.The first part of the course stayed close to take-of...\nContinue reading...\nRacing Under Blue Skies\n09/10/2026\nAfter the drama of the previous day’s final leg, Task 5 brought a smoother race through Baixo Guandu, despite similarly challenging conditions.The sky was again mostly blue, with a lower cloud base an...\nContinue reading...\nA Dramatic Finish in Unusual Baixo Guandu Conditions\n08/10/2026\nTask 4 brought some rather unusual conditions for Baixo Guandu, with blue skies, scattered cirrus clouds and noticeably lower thermal tops. An inversion around 1,800 metres AMSL limited the available...\nContinue reading...\nTask 3 - A Scenic 101 km Race Through Baixo Guandu\n07/10/2026\nTask 3 of the Paragliding World Cup in Brazil took pilots on a 101 km course through some less frequently used areas around Baixo Guandu.From the main takeoff, the task first headed south — a directio...\nContinue reading...\nA Strong Start to the PWC in Brazil\n03/10/2026\nThe Paragliding World Cup in Brazil is underway, with the first two tasks delivering very different but highly competitive races.Task 1 was flown under mostly cloudy skies, with only occasional period...\nContinue reading...\nPWC Baixo Guandu: Back to Brazil\n29/09/2026\nThe Paragliding World Cup heads to Brazil for the third event of the 2026 season, following Gemona in Italy and Sopot in Bulgaria. The competition returns to Baixo Guandu, a well-known flying area in...\nContinue reading...\nCongratulations to the winners, PWC Bulgaria, Sopot, 2026\n13/09/2026\nOverall, Stanislav Klikar claimed victory in the Competition, followed by Honorin Hamard and Selever Bogdan Tudor in 2nd and 3rd place, respectively.In the Women's ranking, Keiko Hiraki dominated the...\nContinue reading...",
+      "normalized_text": "Open Call: Social Media Manager for the Paragliding World Cup\n28/12/2026\nDear pilots, organisers and friends of the Paragliding World Cup,The PWCA is looking for a Social Media Manager for the 2027 season.You will plan, create and coordinate the content on our social media...\nContinue reading...\nUpdate on the 2027 PWCA calendar\n02/12/2026\nDear Pilots,Yesterday, 01 dec 2026, the organiser of the planned 2027 PWC in Targasonne has informed us that they withdrawn, citing uncertainty surrounding the ongoing budget vote. Organisers need fin...\nContinue reading...\nCongratulations to the winners, PWCA Brazil Baixo Guandu 2026\n11/10/2026\nOverall, Andy Aebi claimed victory in the Competition, followed by Claudio Matos and Erico Oliveira in 2nd and 3rd place, respectively.In the Women's ranking, Violeta Jimenez dominated the field in fi...\nContinue reading...\nA Tactical Final Day in Baixo Guandu\n10/10/2026\nThe final task of the PWC Brazil was flown in weaker conditions, making it a noticeably slower and more tactical race under another mostly blue sky.The first part of the course stayed close to take-of...\nContinue reading...\nRacing Under Blue Skies\n09/10/2026\nAfter the drama of the previous day’s final leg, Task 5 brought a smoother race through Baixo Guandu, despite similarly challenging conditions.The sky was again mostly blue, with a lower cloud base an...\nContinue reading...\nA Dramatic Finish in Unusual Baixo Guandu Conditions\n08/10/2026\nTask 4 brought some rather unusual conditions for Baixo Guandu, with blue skies, scattered cirrus clouds and noticeably lower thermal tops. An inversion around 1,800 metres AMSL limited the available...\nContinue reading...\nTask 3 - A Scenic 101 km Race Through Baixo Guandu\n07/10/2026\nTask 3 of the Paragliding World Cup in Brazil took pilots on a 101 km course through some less frequently used areas around Baixo Guandu.From the main takeoff, the task first headed south — a directio...\nContinue reading...\nA Strong Start to the PWC in Brazil\n03/10/2026\nThe Paragliding World Cup in Brazil is underway, with the first two tasks delivering very different but highly competitive races.Task 1 was flown under mostly cloudy skies, with only occasional period...\nContinue reading...\nPWC Baixo Guandu: Back to Brazil\n29/09/2026\nThe Paragliding World Cup heads to Brazil for the third event of the 2026 season, following Gemona in Italy and Sopot in Bulgaria. The competition returns to Baixo Guandu, a well-known flying area in...\nContinue reading...",
       "title": "Paragliding World Cup",
       "url": "https://pwca.org/news"
-    },
-    "pwca_news~3b8022dd21": {
-      "attachments": [],
-      "content_hash": "sha256:31d00d10c908dafaf22e5940d45b9981bdca75ad077b78eb040503659d003fe9",
-      "final_url": "https://pwca.org/news/155",
-      "headings": [
-        "Congratulations to the winners, PWC Bulgaria, Sopot, 2026"
-      ],
-      "last_success_at": "2026-10-13T14:42:06Z",
-      "links": [
-        {
-          "text": "back to all news",
-          "url": "https://pwca.org/news"
-        }
-      ],
-      "normalized_text": "back to all news\nCongratulations to the winners, PWC Bulgaria, Sopot, 2026\n13/09/2026\nOverall, Stanislav Klikar claimed victory in the Competition, followed by Honorin Hamard and Selever Bogdan Tudor in 2nd and 3rd place, respectively.\nIn the Women's ranking, Keiko Hiraki dominated the field in first place, followed by Tomoko Yoshikawa in 2nd place.\nThe podium for the teams is as follows: SKY PARAGLIDERS in first place, JACK & JONES in second, and CROSSCOUNTRY MAGAZINE in third place.\nOVERALL\n1 Stanislav Klikar flying Sky Harpy / Ozone Submarine - sponsored by Laa CR, SKY Paragliders\n2 Honorin Hamard flying Ozone Enzo 3 / Ozone Submarine - sponsored by AltitudeEyewear, Naviter, LaManche, XCtracer, Ozone, LesArchanges, FFVL, Icaro, LigueNormandieVL, PlaineAltitude\n3 Selever Bogdan Tudor flying Ozone Enzo 3 / Ozone Submarine\nWOMEN\n1 Keiko Hiraki flying Ozone Enzo 3 / Ozone Submarine - sponsored by FieldPro/API/Falhawk/Nagao\n2 Tomoko Yoshikawa flying Ozone Enzo 3 / Gin Genie Race 5 - sponsored by aerotact, GIN Gliders\nTEAMS\n1 SKY PARAGLIDERS\n2 JACK & JONES\n3 CROSSCOUNTRY MAGAZINE\nUp next is the Paragliding World Cup Brazil, Baixo Guandu, 2026 , from 3 to 10 October 2026.",
-      "title": "Paragliding World Cup",
-      "url": "https://pwca.org/news/155"
     },
     "pwca_news~5127ec767f": {
       "attachments": [],
@@ -356,6 +341,33 @@
       "title": "Paragliding World Cup",
       "url": "https://pwca.org/news/161"
     },
+    "pwca_news~ac1f50c5cc": {
+      "attachments": [
+        {
+          "text": "https://pwca.org/storage/5762/2026-12-27-Open-Call-Social-Media-Manager.pdf",
+          "url": "https://pwca.org/storage/5762/2026-12-27-Open-Call-Social-Media-Manager.pdf"
+        }
+      ],
+      "content_hash": "sha256:2f933979f5c6b4341d02a6d6844b604428e073bdd23f8db3e049ac5ba6f1d0c9",
+      "final_url": "https://pwca.org/news/168",
+      "headings": [
+        "Open Call: Social Media Manager for the Paragliding World Cup"
+      ],
+      "last_success_at": "2026-12-28T09:20:43Z",
+      "links": [
+        {
+          "text": "back to all news",
+          "url": "https://pwca.org/news"
+        },
+        {
+          "text": "https://pwca.org/storage/5762/2026-12-27-Open-Call-Social-Media-Manager.pdf",
+          "url": "https://pwca.org/storage/5762/2026-12-27-Open-Call-Social-Media-Manager.pdf"
+        }
+      ],
+      "normalized_text": "back to all news\nOpen Call: Social Media Manager for the Paragliding World Cup\n28/12/2026\nDear pilots, organisers and friends of the Paragliding World Cup,\nThe PWCA is looking for a Social Media Manager for the 2027 season.\nYou will plan, create and coordinate the content on our social media channels, before, during and between the World Cup events. You will bring the races, the pilots and their stories to a worldwide audience. The work is remote with flexible hours; at the Superfinal you are on site.\nWe are looking for someone with proven social media experience, strong skills in video and visual content, well written English and a passion for paragliding competition. The position is open to everyone; you do not need to be a PWCA member.\nYou find the full open call attached / here: https://pwca.org/storage/5762/2026-12-27-Open-Call-Social-Media-Manager.pdf\nPlease send your application in English to pwca@pwca.org, latest by 17 January 2027. The new Social Media Manager will start in early March 2027, after the PWC India.\nPlease share this call with anyone who might be interested.\nBest regards,\nThe PWCA Committee",
+      "title": "Paragliding World Cup",
+      "url": "https://pwca.org/news/168"
+    },
     "pwca_news~d979e5e1c1": {
       "attachments": [],
       "content_hash": "sha256:dd960f2a4480c8a8708837a2fed6b528e1d51d35e6a0246c2910e4831e8f3e32",
@@ -380,7 +392,6 @@
     "panchgani_asian_tour": {},
     "panchgani_world_cup": {},
     "pwca_news": {
-      "https://pwca.org/news/155": "pwca_news~3b8022dd21",
       "https://pwca.org/news/156": "pwca_news~d979e5e1c1",
       "https://pwca.org/news/158": "pwca_news~6715b9c038",
       "https://pwca.org/news/159": "pwca_news~521b9ec104",
@@ -388,7 +399,8 @@
       "https://pwca.org/news/161": "pwca_news~a56a7aff45",
       "https://pwca.org/news/162": "pwca_news~82eb01c33a",
       "https://pwca.org/news/163": "pwca_news~5127ec767f",
-      "https://pwca.org/news/165": "pwca_news~9baf653680"
+      "https://pwca.org/news/165": "pwca_news~9baf653680",
+      "https://pwca.org/news/168": "pwca_news~ac1f50c5cc"
     }
   }
 }
